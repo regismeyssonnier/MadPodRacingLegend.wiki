@@ -61,7 +61,7 @@ Le steering,  c'est la différence entre le vecteur vitesse normalisé et le vec
 
 Voici une image qui le détaille très bien.
 
-![](https://cdn.tutsplus.com/gamedev/authors/legacy/Fernando%20Bevilacqua/2012/10/08/steering_forces.png)
+![steering_forces](https://github.com/regismeyssonnier/MadPodRacingLegend/assets/67794100/9b71db72-9689-47bc-9c19-edd43b80454e)
 
 Voici le pseudo code du steering:
 
