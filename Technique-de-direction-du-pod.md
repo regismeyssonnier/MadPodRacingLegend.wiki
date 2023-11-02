@@ -66,11 +66,12 @@ Voici une image qui le détaille très bien.
 Voici le pseudo code du steering:
 
 ****`desired_velocity = normalize(target - position) * max_velocity`****
+
 ****`steering = desired_velocity - velocity`****
 
 Look at the code for more precision. It's a calcul very complicated to understand.
 
-#4 . Performance
+# 4. Performance
 
 I obtain better performance with the ussage of the steering in my implementation. The pod pass easily the checkpoint with the finest way.
 
