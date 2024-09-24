@@ -158,3 +158,5 @@ After that, we use the function Backpropagation to backpropagate the score and u
 ## 5. Conclusion
 
 The RMCTS is best than MCTS in the most of useful case. You can control the depth of the algorithm, what you don't do with the MCTS.
+
+Hey use this like you want. YO MAN 🥇 💯 
