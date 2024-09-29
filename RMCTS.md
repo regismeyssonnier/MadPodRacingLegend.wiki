@@ -141,7 +141,7 @@ int Selection(Node* root, Node** leaf, double scale){
 
 ```
 
-## 4. why it is runnong ALL STAR
+## 4. why it is running ALL STAR
 
 Because it uses UCB to select a child who is a the move to run in the game.
 
